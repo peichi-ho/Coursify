@@ -132,9 +132,5 @@ SESSION_SECRET=<至少 32 字元的隨機字串>
 node scripts/concurrency-test.mjs
 ```
 
-## 已知限制與下一步
 
-- **CI**：目前測試需要手動執行，下一步是建立測試用資料庫，讓 GitHub Actions 在每次 push 時自動跑型別檢查、build 與整合測試
-- **Lint**：升級 Next.js 後新的 lint 規則在舊頁面有 10 個錯誤（主要是 `useEffect` 內直接 `setState`），尚未清理
-- **儲值**：點數儲值是模擬流程，尚未串接金流
-- **筆記試閱**：目前沒有真正的試閱功能（例如只給第一頁），購買前只能看到標題與價格
+
